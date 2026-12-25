@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kunxu Chen — AI Application Engineer</title>
+  <meta name="description" content="Kunxu Chen builds Python tools for testing AI agents and automating data workflows. Try a tiny experiment about retries and explore his open-source projects.">
+  <meta name="theme-color" content="#fbfbff">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta property="og:title" content="Kunxu Chen — AI Application Engineer">
+  <meta property="og:description" content="Explore my Python projects and try a small experiment. One timeout, two inboxes. How many emails arrived?">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kx-36.github.io/">
+  <meta property="og:image" content="https://kx-36.github.io/assets/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kunxu Chen, AI Application Engineer. A pixel cat sleeps on a smiling computer.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://kx-36.github.io/">
+  <link rel="alternate" hreflang="zh" href="https://kx-36.github.io/?lang=zh">
+  <link rel="alternate" hreflang="en" href="https://kx-36.github.io/?lang=en">
+  <link rel="icon" href="assets/buddy.svg" type="image/svg+xml">
+  <script>
+    // Read appearance before paint. A file preview may disable local storage.
+    try {
+      const saved = localStorage.getItem('kx.appearance');
+      if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body id="home">
+  <a class="skip" href="#main" data-zh="跳到正文">Skip to content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol viewBox="0 0 24 24" id="github"><path fill="currentColor" stroke="none" d="M12 .5a11.8 11.8 0 0 0-3.73 23c.59.11.8-.25.8-.56v-2.21c-3.28.71-3.97-1.39-3.97-1.39-.53-1.37-1.31-1.73-1.31-1.73-1.07-.74.08-.72.08-.72 1.19.08 1.81 1.22 1.81 1.22 1.05 1.81 2.76 1.29 3.43.99.11-.76.41-1.29.75-1.58-2.62-.3-5.38-1.32-5.38-5.84 0-1.29.46-2.35 1.22-3.18-.12-.3-.53-1.51.12-3.14 0 0 .99-.32 3.25 1.21A11.28 11.28 0 0 1 12 6.17c1 0 2.01.14 2.95.4 2.25-1.53 3.24-1.21 3.24-1.21.65 1.63.24 2.84.12 3.14.76.83 1.22 1.89 1.22 3.18 0 4.54-2.77 5.54-5.4 5.83.43.37.81 1.09.81 2.2v3.23c0 .31.22.68.81.56A11.8 11.8 0 0 0 12 .5Z"/></symbol>
+    <symbol viewBox="0 0 24 24" id="arrow"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol viewBox="0 0 24 24" id="down"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol viewBox="0 0 24 24" id="moon"><path d="M20.8 14A9 9 0 1 1 10 3.2 7 7 0 0 0 20.8 14Z"/></symbol>
+    <symbol viewBox="0 0 24 24" id="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4.2 4.2l1.5 1.5m12.6 12.6 1.5 1.5M4.2 19.8l1.5-1.5M18.3 5.7l1.5-1.5"/></symbol>
+    <symbol viewBox="0 0 24 24" id="globe"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.4" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+    <symbol viewBox="0 0 24 24" id="mail"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol viewBox="0 0 24 24" id="menu"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+    <symbol viewBox="0 0 24 24" id="close"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  </svg>
+
+  <header class="wrap mast">
+    <a class="wordmark" href="#home" aria-label="kx-36, home" data-label="kx-36，回到顶部"><img src="assets/buddy.svg" width="39" height="35" alt="">kx-36</a>
+    <nav id="navigation" aria-label="Main" data-label="主导航">
+      <a href="#projects" data-zh="项目">Projects</a>
+      <a href="#playground" data-zh="实验室">Playground</a>
+      <a href="#about" data-zh="关于我">About</a>
+    </nav>
+    <div class="preferences js-only">
+      <button class="language" id="language" type="button" aria-label="切换到中文" data-label="EN, switch to English">
+        <svg class="icon" aria-hidden="true"><use href="#globe"/></svg><span data-zh="EN">中文</span>
+      </button>
+      <button class="square" id="appearance" type="button" aria-label="Dark mode" data-label="深色模式" aria-pressed="false">
+        <svg class="icon" aria-hidden="true"><use href="#moon"/></svg>
+      </button>
+      <button class="square" id="toggle-nav" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Menu" data-label="导航菜单">
+        <svg class="icon" aria-hidden="true"><use href="#menu"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="intro" aria-labelledby="name">
+      <div class="introduction">
+        <p class="hello"><img src="assets/hand.svg" alt="" width="30" height="26"><span data-zh="你好，我是">Hi, I’m</span></p>
+        <h1 id="name">Kunxu Chen<span class="cursor" aria-hidden="true"></span></h1>
+        <p class="role" data-zh="AI 应用工程师">AI Application Engineer</p>
+        <p class="pitch" data-zh="我用 Python 测试智能体、自动处理数据，也把难复现的故障做成能亲手试的小实验。">I build Python tools for AI agents and data workflows. I turn elusive bugs into experiments you can try.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects"><span data-zh="查看项目">View projects</span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+          <a class="button secondary" href="https://github.com/kx-36"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub<svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="studio">
+        <img src="assets/desk.webp" width="1448" height="1086" fetchpriority="high" alt="An orange cat napping on a smiling pixel-art computer beside a coffee cup and a plant." data-alt="一只橘猫趴在微笑的像素电脑上打盹，旁边放着一杯咖啡和一盆绿植。">
+      </div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title" class="block">
+      <div class="section-heading">
+        <h2 id="projects-title"><img src="assets/folder.svg" width="36" height="31" alt=""><span data-zh="精选项目">Selected projects</span></h2>
+        <a class="link all" href="https://github.com/kx-36?tab=repositories"><span data-zh="全部仓库">All repositories</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="projects">
+        <article>
+          <a class="cover" href="https://kx-36.github.io/ackdrop/?lang=en" data-demo aria-label="Try the AckDrop demo" data-label="体验 AckDrop 演示"><img src="assets/inbox.png" width="270" height="96" alt=""></a>
+          <div class="project-copy">
+            <h3><a href="https://github.com/kx-36/ackdrop">AckDrop</a></h3>
+            <p data-zh="智能体发邮件时超时了。再试一次，会不会发两封？用两个模拟收件箱测试 Python 和 LangGraph 的重试逻辑。">An agent sends an email and times out. Will a retry send it twice? Test Python and LangGraph retries in two simulated inboxes.</p>
+            <div class="project-links">
+              <a class="link" href="https://kx-36.github.io/ackdrop/?lang=en" data-demo><span data-zh="体验演示">Live demo</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <a class="link source" href="https://github.com/kx-36/ackdrop" aria-label="AckDrop source code" data-label="查看源码，AckDrop"><svg class="icon" aria-hidden="true"><use href="#github"/></svg><span data-zh="查看源码">Source code</span></a>
+            </div>
+          </div>
+        </article>
+        <article>
+          <a class="cover" href="https://github.com/kx-36/FedMem-VOI/blob/main/demo.py" aria-label="Read the FedMem-VOI Python example" data-label="查看 FedMem-VOI Python 示例"><img src="assets/memory.png" width="270" height="96" alt=""></a>
+          <div class="project-copy">
+            <h3><a href="https://github.com/kx-36/FedMem-VOI">FedMem-VOI</a></h3>
+            <p data-zh="有些任务缺少反馈时，还能比较两种策略吗？这个合成数据示例用 Python 算出差值的上下界，保留未知结果。">How do you compare two policies when some outcomes are missing? This Python example uses synthetic data to bound the difference.</p>
+            <div class="project-links">
+              <a class="link" href="https://github.com/kx-36/FedMem-VOI/blob/main/demo.py"><span data-zh="查看示例">View example</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <a class="link source" href="https://github.com/kx-36/FedMem-VOI" aria-label="FedMem-VOI source code" data-label="查看源码，FedMem-VOI"><svg class="icon" aria-hidden="true"><use href="#github"/></svg><span data-zh="查看源码">Source code</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" id="playground" aria-labelledby="lab-title">
+      <div class="section-heading">
+        <h2 id="lab-title"><img src="assets/game.svg" width="36" height="27" alt=""><span data-zh="实验室">Playground</span></h2>
+        <a class="link all" data-demo href="https://kx-36.github.io/ackdrop/?mode=quiz&amp;lang=en"><span data-zh="挑战五道题">Play five rounds</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="lab">
+        <div class="control">
+          <h3 data-zh="超时之后，发了几封邮件？">One timeout, two inboxes.</h3>
+          <p data-zh="第一次发送超时了。换一种处理方式，看看两种情况下各会收到几封邮件。">The first send timed out. Choose a strategy and see how many emails arrive in each scenario.</p>
+          <div class="strategies js-only" role="group" aria-label="Send strategy" data-label="发送策略">
+            <button data-policy="retry" type="button" aria-pressed="true" data-zh="直接重试">Retry</button>
+            <button data-policy="stop" type="button" aria-pressed="false" data-zh="停止">Stop</button>
+            <button data-policy="request" type="button" aria-pressed="false" data-zh="复用请求 ID">Reuse request ID</button>
+          </div>
+          <label class="honour js-only"><input type="checkbox" id="dedupe" checked><span data-zh="服务端能按请求 ID 去重">Server deduplicates by request ID</span></label>
+          <noscript><p>Enable JavaScript to change the retry strategy. These results show a plain retry.</p></noscript>
+        </div>
+        <div class="result" aria-live="polite" aria-atomic="true">
+          <div class="inbox"><span data-zh="第一次请求没送达">First request lost</span><div class="count"><span class="letters" aria-hidden="true"><svg class="icon"><use href="#mail"/></svg></span><b>1 email</b></div></div>
+          <div class="inbox"><span data-zh="已投递，但回执丢失">First receipt lost</span><div class="count"><span class="letters" aria-hidden="true"><svg class="icon"><use href="#mail"/></svg><svg class="icon"><use href="#mail"/></svg></span><b>2 emails</b></div></div>
+          <p id="insight">If the first email arrived but its receipt got lost, a plain retry sends a second copy.</p>
+        </div>
+      </div>
+      <p class="credit"><span data-zh="回放自">Replayed from</span> <a id="replay" href="https://kx-36.github.io/ackdrop/?lang=en&amp;case=basic&amp;policy=retry">AckDrop</a><span data-zh=" 的模拟测试。不会发送真实邮件。"> simulations. No real email is sent.</span></p>
+    </section>
+
+    <section class="block about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title"><img src="assets/plant.svg" alt="" width="35" height="33"><span data-zh="关于我">About me</span></h2>
+      <div>
+        <p data-zh="我做过智能体工作流、多模态模型微调、异常检测和时间序列预测。最近我在琢磨，如果最后的回执丢了，怎么知道智能体到底有没有完成任务？">I’ve worked on agent workflows, multimodal fine-tuning, anomaly detection, and time-series forecasting. Lately I’ve been exploring how to tell whether an agent actually finished a task when the final response goes missing.</p>
+        <p data-zh="如果你遇到过有意思的重试故障，欢迎用虚构数据写一个能复现问题的例子。">Seen a surprising retry failure? I’d love to see a small example with synthetic data.</p>
+        <a class="link" href="https://github.com/kx-36/ackdrop/issues/new?template=counterexample.md"><span data-zh="在 GitHub 分享一个案例">Share a case on GitHub</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="wordmark" href="https://github.com/kx-36"><img src="assets/buddy.svg" width="28" height="25" alt="">kx-36</a>
+    <span>© Kunxu Chen</span>
+    <a class="link source" href="#home"><span data-zh="回到顶部">Back to top</span><svg class="icon up" aria-hidden="true"><use href="#down"/></svg></a>
+  </footer>
+</body>
+</html>
