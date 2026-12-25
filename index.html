@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kunxu Chen — AI Application Engineer</title>
-  <meta name="description" content="Kunxu Chen builds Python tools for testing AI agents and automating data workflows. Try a tiny experiment about retries and explore his open-source projects.">
+  <meta name="description" content="Kunxu Chen builds open-source tools for AI evaluation, streaming clients and agent testing. Compare two runs, replay a byte stream or try a retry policy.">
   <meta name="theme-color" content="#fbfbff">
   <meta name="color-scheme" content="light dark">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta property="og:title" content="Kunxu Chen — AI Application Engineer">
-  <meta property="og:description" content="Explore my Python projects and try a small experiment. One timeout, two inboxes. How many emails arrived?">
+  <meta property="og:description" content="Explore my AI engineering tools. Compare evaluations, reproduce a broken stream or test a retry policy in your browser.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://kx-36.github.io/">
   <meta property="og:image" content="https://kx-36.github.io/assets/share.png">
@@ -71,7 +71,7 @@
         <p class="hello"><img src="assets/hand.svg" alt="" width="30" height="26"><span data-zh="你好，我是">Hi, I’m</span></p>
         <h1 id="name">Kunxu Chen<span class="cursor" aria-hidden="true"></span></h1>
         <p class="role" data-zh="AI 应用工程师">AI Application Engineer</p>
-        <p class="pitch" data-zh="我用 Python 测试智能体、自动处理数据，也把难复现的故障做成能亲手试的小实验。">I build Python tools for AI agents and data workflows. I turn elusive bugs into experiments you can try.</p>
+        <p class="pitch" data-zh="我用 Python 和 JavaScript 测试智能体、自动处理数据，也把难复现的故障做成能亲手试的小实验。">I build Python and JavaScript tools for AI agents and data workflows. I turn elusive bugs into experiments you can try.</p>
         <div class="actions">
           <a class="button primary" href="#projects"><span data-zh="查看项目">View projects</span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
           <a class="button secondary" href="https://github.com/kx-36"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub<svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
@@ -88,6 +88,28 @@
         <a class="link all" href="https://github.com/kx-36?tab=repositories"><span data-zh="全部仓库">All repositories</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <div class="projects">
+        <article>
+          <a class="cover" href="https://kx-36.github.io/evaltwins/?lang=en" data-demo aria-label="Compare two runs with EvalTwins" data-label="用 EvalTwins 对比两次评测"><img src="assets/evaltwins.png" width="270" height="96" alt=""></a>
+          <div class="project-copy">
+            <h3><a href="https://github.com/kx-36/evaltwins">EvalTwins</a></h3>
+            <p data-zh="总分从 3/6 提高到 5/6，哪一题反而退步了？粘贴表格逐题比较，或用 Python 检查关键失败、费用和延迟。">Your AI score rose from 3/6 to 5/6. Which case got worse? Paste a table to compare runs or set release rules in Python.</p>
+            <div class="project-links">
+              <a class="link" href="https://kx-36.github.io/evaltwins/?lang=en" data-demo><span data-zh="比较结果">Compare runs</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <a class="link source" href="https://github.com/kx-36/evaltwins" aria-label="EvalTwins source code" data-label="查看源码，EvalTwins"><svg class="icon" aria-hidden="true"><use href="#github"/></svg><span data-zh="查看源码">Source code</span></a>
+            </div>
+          </div>
+        </article>
+        <article>
+          <a class="cover" href="https://kx-36.github.io/splitsse/?lang=en" data-demo aria-label="Replay a byte stream with SplitSSE" data-label="用 SplitSSE 重放字节流"><img src="assets/splitsse.png" width="270" height="96" alt=""></a>
+          <div class="project-copy">
+            <h3><a href="https://github.com/kx-36/splitsse">SplitSSE</a></h3>
+            <p data-zh="为什么流式回答里的汉字偶尔会变成乱码？拖动字节切点复现问题，再用 Node.js 测试自己的 SSE 解析器。">Why do emoji break in streamed replies? Move a byte boundary to reproduce the bug, then test your SSE parser in Node.js.</p>
+            <div class="project-links">
+              <a class="link" href="https://kx-36.github.io/splitsse/?lang=en" data-demo><span data-zh="重放数据流">Replay stream</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <a class="link source" href="https://github.com/kx-36/splitsse" aria-label="SplitSSE source code" data-label="查看源码，SplitSSE"><svg class="icon" aria-hidden="true"><use href="#github"/></svg><span data-zh="查看源码">Source code</span></a>
+            </div>
+          </div>
+        </article>
         <article>
           <a class="cover" href="https://kx-36.github.io/ackdrop/?lang=en" data-demo aria-label="Try the AckDrop demo" data-label="体验 AckDrop 演示"><img src="assets/inbox.png" width="270" height="96" alt=""></a>
           <div class="project-copy">
