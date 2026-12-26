@@ -1,4 +1,4 @@
-# Kunxu Chen’s personal site
+# KxChen36’s personal site
 
 [English](https://kx-36.github.io/?lang=en) · [中文](https://kx-36.github.io/?lang=zh)
 

@@ -78,8 +78,8 @@
   function localize() {
     const chinese = lang === 'zh';
     root.lang = chinese ? 'zh-CN' : 'en';
-    document.title = chinese ? 'Kunxu Chen — AI 应用工程师' : title;
-    description.content = chinese ? 'Kunxu Chen 的个人主页。逐题比较 AI 评测、重放流式响应，在模拟收件箱里测试智能体重试策略。' : originalDescription;
+    document.title = chinese ? 'KxChen36 — AI 应用工程师' : title;
+    description.content = chinese ? 'KxChen36 的个人主页。逐题比较 AI 评测、重放流式响应，在模拟收件箱里测试智能体重试策略。' : originalDescription;
     copy.forEach(([node, english]) => { node.textContent = chinese ? node.dataset.zh : english; });
     labels.forEach(([node, english]) => node.setAttribute('aria-label', chinese ? node.dataset.label : english));
     alts.forEach(([node, english]) => { node.alt = chinese ? node.dataset.alt : english; });
