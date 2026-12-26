@@ -161,6 +161,29 @@
       <p class="credit"><span data-zh="回放自">Replayed from</span> <a id="replay" href="https://kx-36.github.io/ackdrop/?lang=en&amp;case=basic&amp;policy=retry">AckDrop</a><span data-zh=" 的模拟测试。不会发送真实邮件。"> simulations. No real email is sent.</span></p>
     </section>
 
+    <section class="block upstream" id="contributions" aria-labelledby="upstream-title">
+      <div class="section-heading">
+        <h2 id="upstream-title"><img src="assets/branch.svg" alt="" width="36" height="36"><span data-zh="开源贡献">Upstream work</span></h2>
+        <a class="link all" href="https://github.com/kx-36/kx-36/tree/main/repro"><span data-zh="复现指南">Run the checks</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <ul class="patches">
+        <li>
+          <h3><a href="https://github.com/vega/vega-lite/pull/10033">Vega-Lite <span>#10033</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+          <div>
+            <p data-zh="两张图共享选区，只有第二张设置了初始范围，打开图表时选区却是空的。补丁保留了这个范围和它对应的视图、字段。">Two charts share a brush, but its initial range disappears when only the second chart sets it. The patch keeps the range with the view and field that supplied it.</p>
+            <a class="link" href="https://github.com/kx-36/kx-36/blob/main/repro/shared-brush.mjs" data-zh="查看四种初始化方式的测试">See the four initialization tests</a>
+          </div>
+        </li>
+        <li>
+          <h3><a href="https://github.com/mholt/PapaParse/pull/1259">Papa Parse <span>#1259</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+          <div>
+            <p data-zh="CSV 第一块多读一个字符，两列数据就变成了一列。改用完整记录判断分隔符后，同一份样本按 21 种大小分块，解析结果都一致。">One extra character in the first chunk can turn a two-column CSV into one column. With the patch, all 21 chunk sizes produce the same two records on the test input.</p>
+            <a class="link" href="https://github.com/kx-36/kx-36/blob/main/repro/csv-chunks.mjs" data-zh="查看 CSV 分块测试">See the CSV chunk test</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
     <section class="block about" id="about" aria-labelledby="about-title">
       <h2 id="about-title"><img src="assets/plant.svg" alt="" width="35" height="33"><span data-zh="关于我">About me</span></h2>
       <div>
